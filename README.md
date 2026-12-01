@@ -107,13 +107,16 @@
 
 ---
 
-### GitHub Activity
+### Contribution Activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FabioRieker&theme=tokyonight" width="98%" alt="Profile Details"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FabioRieker/FabioRieker/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FabioRieker/FabioRieker/output/snake-light.svg" />
+    <img src="https://raw.githubusercontent.com/FabioRieker/FabioRieker/output/snake-dark.svg" width="100%" alt="Contribution snake" />
+  </picture>
 </p>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=FabioRieker&theme=tokyonight" width="48%" alt="GitHub Stats"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=FabioRieker&theme=tokyonight" width="48%" alt="Top Languages"/>
-</p>
+<div align="center">
+  <img src="./footer.svg" width="100%" alt="Footer"/>
+</div>
