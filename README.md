@@ -1,77 +1,156 @@
-<h1 align="center">Fabio Rieker</h1>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3b2f63,100:7aa2f7&height=210&section=header&text=Fabio%20Rieker&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20%26%20Full-Stack%20Developer%20%C2%B7%20Madrid%2C%20Spain&descAlignY=60&descSize=18&descAlign=50" width="100%" alt="Fabio Rieker Banner"/>
+</div>
+
 <p align="center">
-  <strong>Full-Stack & Backend Developer in training</strong> · DAM 2 · Madrid, Spain
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=680&lines=Java+%26+Spring+Boot+Backend+Developer;Angular+%C2%B7+React+%C2%B7+Ionic+Multiplatform+Apps;Linux+%2F+NixOS+Flakes+%C2%B7+Docker+%C2%B7+CI%2FCD+%C2%B7+AWS;Building+real+systems+%26+AI+agentic+workflows" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://mi-portfolio-fabio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/fabio-rieker/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat" alt="LinkedIn"/></a>
-  <a href="mailto:fabiorieker@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://mi-portfolio-fabio.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://www.linkedin.com/in/fabio-rieker/">
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:fabiorieker@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=FabioRieker&label=Views&color=7aa2f7&style=for-the-badge" alt="Profile views"/>
 </p>
 
 ---
 
-### About Me
+### `whoami`
 
-2nd-year student of **Desarrollo de Aplicaciones Multiplataforma (DAM)** at Instituto Nebrija (Madrid), building on a systems background as **Técnico en Sistemas Microinformáticos y Redes (SMR)** and an **AWS Cloud Foundations** certification.
+```yaml
+fabio@nixos:~$ cat profile.yml
 
-I focus on building reliable, tested and deployable software — combining **Java / Spring Boot** on the backend, **TypeScript (Angular, React, Ionic)** on the frontend, and **Linux / Docker / CI-CD** practices to ship end-to-end systems.
-
-- **Backend**: Java, Spring Boot, REST APIs, relational databases, auth & security
-- **Frontend & Hybrid**: TypeScript, Angular, React, Ionic, accessible UIs (WCAG AA)
-- **Systems & DevOps**: Linux / NixOS (Flakes), Docker, GitHub Actions, AWS
-- **Automation**: building personal developer & AI-assisted workflows
+name:           Fabio Rieker
+location:       Madrid, Spain 🇪🇸
+education:
+  - "2nd-year DAM (Multiplatform App Development) @ Instituto Nebrija"
+  - "SMR (Microcomputer Systems & Networks)"
+certification:  "AWS Academy Cloud Foundations"
+languages:      ["Spanish (Native)", "English (B2)", "German"]
+focus:
+  backend:      ["Java", "Spring Boot", "REST APIs", "MySQL", "Supabase RLS", "OAuth 2.0"]
+  frontend:     ["TypeScript", "Angular", "React", "Ionic", "WCAG AA Accessibility"]
+  devops:       ["Linux", "NixOS (Flakes)", "Docker", "Nginx", "GitHub Actions", "AWS"]
+  automation:   ["AI Agentic Pipelines", "OpenCode", "Claude", "Gemini"]
+```
 
 ---
 
 ### Featured Projects
 
-| Project | What it does | Stack | Links |
-|---|---|---|---|
-| **LogiTrack Express** | Hybrid warehouse package reception, inspection & sorting app with unit/E2E testing, Docker/Nginx setup and automated CI/CD. | React, TypeScript, Ionic, Vitest, Playwright, Docker, GitHub Actions | [Repo](https://github.com/FabioRieker/Actividad-2-Individual-React) · [Live Demo](https://logitrack-express-liart.vercel.app) |
-| **NovaGest ERP** | Multiplatform ERP (PWA/hybrid) with decoupled MVVM architecture (Signals/RxJS), Supabase Auth & Row-Level Security, and WCAG AA accessibility. | Angular, Ionic, TypeScript, Supabase, GitHub Actions | [Repo](https://github.com/FabioRieker/NovaGest) · [Live Demo](https://nova-gest-alpha.vercel.app) |
-| **NixOS Flake Config** | Declarative, reproducible NixOS setup using Flakes with multi-environment specializations (Hyprland for work, KDE Plasma for gaming). | Nix, NixOS Flakes, Linux, Bash | [Repo](https://github.com/FabioRieker/nixOS_config) |
-| **RPG D&D (Java + MySQL)** | Turn-based RPG built around object-oriented design and relational database persistence. | Java 17, Maven, MySQL | [Repo](https://github.com/FabioRieker/RPG_DND_POO_java) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📦 LogiTrack Express</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Production-22c55e?style=flat-square" alt="Production"/>
+        <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD"/>
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+      </p>
+      <p>Hybrid warehouse app for package reception, inspection and sorting. Engineered with <b>Vitest</b>, <b>Playwright E2E</b>, <b>Docker + Nginx</b>, Husky/Commitlint and automated CI/CD pipelines.</p>
+      <p><code>React</code> · <code>TypeScript</code> · <code>Ionic</code> · <code>Vite</code> · <code>Playwright</code></p>
+      <p>
+        <a href="https://logitrack-express-liart.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-7aa2f7?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/></a>
+        <a href="https://github.com/FabioRieker/Actividad-2-Individual-React"><img src="https://img.shields.io/badge/Code-1a1b27?style=for-the-badge&logo=github&logoColor=white" alt="Repo"/></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏢 NovaGest ERP</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Production-22c55e?style=flat-square" alt="Production"/>
+        <img src="https://img.shields.io/badge/WCAG_AA-bf91f3?style=flat-square" alt="WCAG AA"/>
+        <img src="https://img.shields.io/badge/Supabase_RLS-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"/>
+      </p>
+      <p>Multiplatform ERP (PWA/hybrid) with decoupled <b>MVVM</b> architecture using Signals & RxJS, <b>Supabase Auth + Row-Level Security</b>, MIT license and automated CI/CD.</p>
+      <p><code>Angular</code> · <code>Ionic 8</code> · <code>TypeScript</code> · <code>Supabase</code> · <code>CI/CD</code></p>
+      <p>
+        <a href="https://nova-gest-alpha.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-7aa2f7?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/></a>
+        <a href="https://github.com/FabioRieker/NovaGest"><img src="https://img.shields.io/badge/Code-1a1b27?style=for-the-badge&logo=github&logoColor=white" alt="Repo"/></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>❄️ NixOS Flake Config</h3>
+      <p>
+        <img src="https://img.shields.io/badge/NixOS_Flakes-5277C3?style=flat-square&logo=nixos&logoColor=white" alt="NixOS"/>
+        <img src="https://img.shields.io/badge/Reproducible-38bdae?style=flat-square" alt="Reproducible"/>
+      </p>
+      <p>Declarative, reproducible Linux workstation built with <b>Nix Flakes</b> and boot specializations: <b>Hyprland</b> for development & <b>KDE Plasma</b> for gaming.</p>
+      <p><code>Nix</code> · <code>Linux</code> · <code>Hyprland</code> · <code>Bash</code> · <code>Direnv</code></p>
+      <p>
+        <a href="https://github.com/FabioRieker/nixOS_config"><img src="https://img.shields.io/badge/Code-1a1b27?style=for-the-badge&logo=github&logoColor=white" alt="Repo"/></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚔️ RPG D&amp;D (Java + MySQL)</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Java_17-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 17"/>
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+      </p>
+      <p>Turn-based RPG built around clean object-oriented architecture, Maven project structure and persistent relational database state in <b>MySQL</b>.</p>
+      <p><code>Java 17</code> · <code>Maven</code> · <code>JDBC</code> · <code>MySQL</code> · <code>POO</code></p>
+      <p>
+        <a href="https://github.com/FabioRieker/RPG_DND_POO_java"><img src="https://img.shields.io/badge/Code-1a1b27?style=for-the-badge&logo=github&logoColor=white" alt="Repo"/></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
----
-
-### Currently Building
-
-- **Suministros y Soluciones Ibérica** *(DAM2 capstone, in progress)* — Multiplatform solution with a **Spring Boot** backend, relational database, and **Ionic/Angular** client served over HTTPS.
-- **Job Hunter** *(private automation project)* — End-to-end agentic pipeline (OpenCode + Claude + Gemini) that captures job offers, scores role fit, tailors CV & cover letter, and sends applications via Gmail after human confirmation.
+<details>
+  <summary><b>🚧 Currently Building (In Progress & Private Lab)</b></summary>
+  <br/>
+  <ul>
+    <li><b>Suministros y Soluciones Ibérica</b> — DAM2 capstone with a <b>Spring Boot</b> backend, relational database, and <b>Ionic/Angular</b> client served over HTTPS.</li>
+    <li><b>Job Hunter</b> — End-to-end AI agentic pipeline (<code>OpenCode</code> + <code>Claude</code> + <code>Gemini</code>) that captures job offers, scores role fit, tailors CV & cover letter, and sends applications via Gmail after human confirmation.</li>
+  </ul>
+</details>
 
 ---
 
 ### Tech Stack
 
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white" alt="Spring Boot"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white" alt="Angular"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Ionic-3880FF?style=flat&logo=ionic&logoColor=white" alt="Ionic"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white" alt="Supabase"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat" alt="AWS"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/NixOS-5277C3?style=flat&logo=nixos&logoColor=white" alt="NixOS"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,ts,angular,react,ionic,python,mysql,supabase,docker,githubactions,aws,linux,nix,nginx,git,bash,vitest&theme=dark&perline=9" alt="Tech Stack"/>
 </p>
 
-| Area | Technologies |
+<details>
+  <summary><b>📋 View detailed stack breakdown</b></summary>
+  <br/>
+
+| Area | Tools & Technologies |
 |---|---|
-| **Backend** | Java, Spring Boot, REST APIs, OAuth 2.0 / Auth & RLS |
-| **Frontend & Mobile** | Angular, React, Ionic, TypeScript, HTML/CSS |
+| **Backend** | Java, Spring Boot, REST APIs, OAuth 2.0, JDBC, Row-Level Security |
+| **Frontend & Hybrid** | TypeScript, Angular (Standalone/Signals), React, Ionic, HTML/CSS |
 | **Data** | SQL, MySQL, Supabase (PostgreSQL) |
-| **Testing & Quality** | Vitest, Playwright (E2E), ESLint, Prettier, Commitlint |
+| **Testing & Quality** | Vitest, Playwright (E2E), ESLint, Prettier, Husky, Commitlint |
 | **Cloud, Systems & DevOps** | AWS (Cloud Foundations), Docker, Nginx, GitHub Actions, Linux, NixOS, Bash |
+
+</details>
 
 ---
 
-### Languages
+### GitHub Analytics
 
-Spanish (native) · English (B2) · German
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FabioRieker&theme=tokyonight" width="96%" alt="Profile Details"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=FabioRieker&theme=tokyonight" width="47%" alt="GitHub Stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=FabioRieker&theme=tokyonight" width="47%" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=FabioRieker&theme=tokyonight&hide_border=true&background=1A1B27&ring=7AA2F7&fire=BF91F3&currStreakLabel=7AA2F7" alt="GitHub Streak"/>
+</p>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:3b2f63,100:1a1b27&height=110&section=footer" width="100%" alt="Footer"/>
+</div>
