@@ -1,61 +1,67 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-</head>
-<body>
+<h1 align="center">Fabio Rieker</h1>
+<p align="center">Backend developer in training · DAM 2 · Madrid 🇪🇸</p>
 
-  <h1>👨‍💻 Fabio Rieker</h1>
-  <p><strong>Backend & Fullstack Developer in Progress</strong><br>
-  DAM student with a strong background in systems, networks, and cloud. I enjoy building functional solutions, automating processes, and learning technologies that solve real-world problems.</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Ionic-3880FF?style=flat&logo=ionic&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white"/>
+</p>
 
-  <section>
-    <h2>🧭 About Me</h2>
-    <ul>
-      <li>🎓 Completed SMR (Microcomputer Systems and Networks) and currently studying DAM (Multiplatform Application Development)</li>
-      <li>🛠 Both programs are part of Spain’s vocational training system (<em>Formación Profesional</em>), focused on practical, job-ready technical education</li>
-      <li>🐧 Experience in technical support, networking, and Linux system administration</li>
-      <li>☁️ Certified in AWS fundamentals and cybersecurity</li>
-      <li>🔍 Focused on backend development, automation, and multiplatform applications</li>
-    </ul>
-  </section>
+---
 
-  <section>
-    <h2>🧪 How I'm Learning</h2>
-    <p>I'm starting my journey in software development, applying my technical support background and automation skills. I learn by doing—working on GitHub projects and exploring Linux environments where I focus on backend, scripting, and application development.</p>
-    <ul>
-      <li>Learning Java and Python to build functional applications</li>
-      <li>Understanding relational databases and how to interact with them</li>
-      <li>Using Git and GitHub to organize my projects and track progress</li>
-      <li>Exploring AWS fundamentals and security best practices</li>
-      <li>Automating simple tasks with Bash scripts</li>
-    </ul>
-  </section>
+### About me
 
-  <section>
-    <h2>🎯 Technical Goals</h2>
-    <ul>
-      <li>Upload projects that reflect my growth as a backend developer</li>
-      <li>Automate tasks and improve workflows with reusable scripts</li>
-      <li>Apply backend technologies in real-world and collaborative environments</li>
-      <li>Improve my technical English and earn a B2 certification</li>
-    </ul>
-  </section>
+2nd-year student of **Desarrollo de Aplicaciones Multiplataforma (DAM)** at Instituto Nebrija (Madrid), building on a background as **Técnico en Sistemas Microinformáticos y Redes (SMR)** and an AWS Cloud Foundations certification.
 
-  <section>
-    <h2>📚 Education</h2>
-    <ul>
-      <li>💻 SMR Technician – Vocational training in Microcomputer Systems and Networks (Graduated with honors)</li>
-      <li>📱 DAM – Higher vocational training in Multiplatform Application Development (Currently enrolled)</li>
-      <li>☁️ AWS Academy Cloud Foundations – 30h</li>
-      <li>🔐 Cybersecurity for Everyone – University of Maryland</li>
-    </ul>
-  </section>
-      <li>📧 fabiorieker@gmail.com</li>
-      <li>📍 Madrid, Spain</li>
-      <li>🔗 <a href="[https://www.linkedin.com](https://www.linkedin.com/feed/)">LinkedIn</a> </li>
-    </ul>
-  </section>
+My focus right now:
 
-</body>
-</html>
+- 🧱 **Backend** with Java & Spring Boot
+- 📱 **Frontend** with Angular and Ionic
+- ☁️ **Cloud & DevSecOps** — building, securing and shipping real systems
+- 🛠 **Automation** — removing repetitive work with my own tools
+
+---
+
+### What I'm working on
+
+- **Suministros y Soluciones Ibérica** — DAM2 PoC with a Spring Boot backend and Ionic/Angular frontend served over HTTPS.
+- **Consultoría de Transformación Digital** — DAM2 project analysing the digital maturity of a DIA Market store in Chamberí.
+- **Job Hunter** — end-to-end agentic pipeline (OpenCode + Claude + Gemini) that captures job offers, scores the fit, generates a tailored CV and cover letter, and sends them via Gmail after my confirmation.
+
+---
+
+### Stack
+
+| Area | Tools |
+|---|---|
+| Backend | Java, Spring Boot, REST APIs, OAuth 2.0 |
+| Frontend | Angular, Ionic, TypeScript, HTML/CSS |
+| Data | SQL, Supabase |
+| Cloud & systems | AWS (Cloud Foundations), Linux, Bash, NixOS |
+| DevEx | Git/GitHub, VSCode, OpenCode |
+
+---
+
+### Languages
+
+🇪🇸 Spanish (native) · 🇬🇧 English (B2) · 🇩🇪 German
+
+---
+
+### Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabio-rieker/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:fabiorieker@gmail.com)
+
+<br>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=FabioRieker&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FabioRieker&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+</p>
