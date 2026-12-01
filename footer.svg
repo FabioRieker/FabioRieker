@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 56" width="1200" height="56" role="img" aria-label="Madrid, Spain · Open to Backend &amp; Full-Stack opportunities">
+  <defs>
+    <linearGradient id="lineG" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#7aa2f7" stop-opacity="0.55"/>
+      <stop offset="75%" stop-color="#bb9af7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#bb9af7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseG" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#bb9af7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace;
+    }
+    @keyframes glide {
+      0% { transform: translateX(-200px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateX(1220px); opacity: 0; }
+    }
+    .runner { animation: glide 5.5s ease-in-out infinite; }
+  </style>
+  <rect x="0" y="10" width="1200" height="1.5" fill="url(#lineG)"/>
+  <rect x="0" y="9.5" width="180" height="2.5" fill="url(#pulseG)" class="runner"/>
+  <text x="600" y="40" text-anchor="middle" class="mono" font-size="12" fill="#565f89">Madrid, Spain  ·  Open to Backend &amp; Full-Stack opportunities  ·  fabiorieker@gmail.com</text>
+</svg>
