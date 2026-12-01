@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="End-to-End Engineering Architecture — Client, Backend, Data, Delivery">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#151621"/>
+      <stop offset="100%" stop-color="#1a1b27"/>
+    </linearGradient>
+
+    <radialGradient id="gLeft" cx="12%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#7aa2f7" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="gRight" cx="88%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#bb9af7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#bb9af7" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#7aa2f7" fill-opacity="0.09"/>
+    </pattern>
+
+    <clipPath id="clip">
+      <rect x="0.5" y="0.5" width="1199" height="219" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace;
+    }
+    @keyframes flow {
+      0% { stroke-dashoffset: 36; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .signal {
+      stroke-dasharray: 8 10;
+      animation: flow 1.6s linear infinite;
+    }
+    .p1 { animation: dotPulse 2.6s ease-in-out infinite 0s; }
+    .p2 { animation: dotPulse 2.6s ease-in-out infinite 0.55s; }
+    .p3 { animation: dotPulse 2.6s ease-in-out infinite 1.10s; }
+    .p4 { animation: dotPulse 2.6s ease-in-out infinite 1.65s; }
+  </style>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="220" fill="url(#bg)"/>
+    <rect width="1200" height="220" fill="url(#dots)"/>
+    <rect width="1200" height="220" fill="url(#gLeft)"/>
+    <rect width="1200" height="220" fill="url(#gRight)"/>
+
+    <text x="36" y="34" class="mono" font-size="11" font-weight="600" letter-spacing="1.2" fill="#565f89">HOW I BUILD · END-TO-END SYSTEM ARCHITECTURE</text>
+    <text x="1164" y="34" text-anchor="end" class="mono" font-size="11" fill="#7aa2f7">DESIGN → TEST → CONTAINERIZE → SHIP</text>
+
+    <!-- Connector Base Lines -->
+    <line x1="286" y1="124" x2="328" y2="124" stroke="#292e42" stroke-width="2"/>
+    <line x1="578" y1="124" x2="620" y2="124" stroke="#292e42" stroke-width="2"/>
+    <line x1="870" y1="124" x2="912" y2="124" stroke="#292e42" stroke-width="2"/>
+
+    <!-- Animated Signal Lines -->
+    <line x1="286" y1="124" x2="328" y2="124" stroke="#7aa2f7" stroke-width="2" stroke-linecap="round" class="signal"/>
+    <line x1="578" y1="124" x2="620" y2="124" stroke="#9aa5ce" stroke-width="2" stroke-linecap="round" class="signal"/>
+    <line x1="870" y1="124" x2="912" y2="124" stroke="#bb9af7" stroke-width="2" stroke-linecap="round" class="signal"/>
+
+    <!-- Arrowheads -->
+    <polygon points="328,124 320,119 320,129" fill="#7aa2f7"/>
+    <polygon points="620,124 612,119 612,129" fill="#9aa5ce"/>
+    <polygon points="912,124 904,119 904,129" fill="#bb9af7"/>
+
+    <!-- 01 · CLIENT LAYER -->
+    <g transform="translate(36, 56)">
+      <rect width="250" height="136" rx="11" fill="#13141f" stroke="#292e42" stroke-width="1"/>
+      <rect x="14" y="0.5" width="222" height="2.5" rx="1.25" fill="#7aa2f7" opacity="0.9"/>
+      <circle cx="22" cy="28" r="4" fill="#7aa2f7" class="p1"/>
+      <text x="34" y="32" class="mono" font-size="11" font-weight="600" letter-spacing="0.8" fill="#7aa2f7">01 · CLIENT LAYER</text>
+      <text x="20" y="64" class="sans" font-size="17" font-weight="700" fill="#e2e8f0">Web &amp; Hybrid Apps</text>
+      <text x="20" y="90" class="mono" font-size="12" fill="#9aa5ce">Angular · React · Ionic</text>
+      <text x="20" y="112" class="mono" font-size="11.5" fill="#565f89">TypeScript · WCAG AA · PWA</text>
+    </g>
+
+    <!-- 02 · BACKEND & AUTH -->
+    <g transform="translate(328, 56)">
+      <rect width="250" height="136" rx="11" fill="#13141f" stroke="#292e42" stroke-width="1"/>
+      <rect x="14" y="0.5" width="222" height="2.5" rx="1.25" fill="#7dcfff" opacity="0.9"/>
+      <circle cx="22" cy="28" r="4" fill="#7dcfff" class="p2"/>
+      <text x="34" y="32" class="mono" font-size="11" font-weight="600" letter-spacing="0.8" fill="#7dcfff">02 · BACKEND &amp; AUTH</text>
+      <text x="20" y="64" class="sans" font-size="17" font-weight="700" fill="#e2e8f0">APIs &amp; Business Logic</text>
+      <text x="20" y="90" class="mono" font-size="12" fill="#9aa5ce">Java 17 · Spring Boot</text>
+      <text x="20" y="112" class="mono" font-size="11.5" fill="#565f89">REST · OAuth 2.0 · Python</text>
+    </g>
+
+    <!-- 03 · DATA & QA -->
+    <g transform="translate(620, 56)">
+      <rect width="250" height="136" rx="11" fill="#13141f" stroke="#292e42" stroke-width="1"/>
+      <rect x="14" y="0.5" width="222" height="2.5" rx="1.25" fill="#9ece6a" opacity="0.9"/>
+      <circle cx="22" cy="28" r="4" fill="#9ece6a" class="p3"/>
+      <text x="34" y="32" class="mono" font-size="11" font-weight="600" letter-spacing="0.8" fill="#9ece6a">03 · DATA &amp; QA</text>
+      <text x="20" y="64" class="sans" font-size="17" font-weight="700" fill="#e2e8f0">Persistence &amp; Tests</text>
+      <text x="20" y="90" class="mono" font-size="12" fill="#9aa5ce">MySQL · Supabase RLS</text>
+      <text x="20" y="112" class="mono" font-size="11.5" fill="#565f89">Vitest · Playwright E2E</text>
+    </g>
+
+    <!-- 04 · SYSTEMS & CLOUD -->
+    <g transform="translate(912, 56)">
+      <rect width="252" height="136" rx="11" fill="#13141f" stroke="#292e42" stroke-width="1"/>
+      <rect x="14" y="0.5" width="224" height="2.5" rx="1.25" fill="#bb9af7" opacity="0.9"/>
+      <circle cx="22" cy="28" r="4" fill="#bb9af7" class="p4"/>
+      <text x="34" y="32" class="mono" font-size="11" font-weight="600" letter-spacing="0.8" fill="#bb9af7">04 · SYSTEMS &amp; CLOUD</text>
+      <text x="20" y="64" class="sans" font-size="17" font-weight="700" fill="#e2e8f0">Ship &amp; Automate</text>
+      <text x="20" y="90" class="mono" font-size="12" fill="#9aa5ce">Docker · Actions · AWS</text>
+      <text x="20" y="112" class="mono" font-size="11.5" fill="#565f89">NixOS Flakes · Nginx · AI</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="219" rx="14" fill="none" stroke="#292e42" stroke-width="1"/>
+</svg>
