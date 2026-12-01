@@ -50,11 +50,12 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>NixOS Flake Config</h4>
-      <p>Declarative, reproducible Linux workstation managed with <b>Nix Flakes</b> and dedicated boot specializations: <b>Hyprland</b> for development and <b>KDE Plasma</b> for gaming.</p>
-      <p><code>Nix</code> · <code>NixOS Flakes</code> · <code>Linux</code> · <code>Hyprland</code> · <code>Bash</code></p>
+      <h4>Developer Portfolio</h4>
+      <p>Personal web portfolio built with <b>React</b>, <b>Vite</b>, <b>Tailwind CSS</b> and <b>Framer Motion</b> with smooth scrolling, responsive design and continuous deployment on Vercel.</p>
+      <p><code>React</code> · <code>Vite</code> · <code>Tailwind CSS</code> · <code>Framer Motion</code> · <code>Vercel</code></p>
       <p>
-        <a href="https://github.com/FabioRieker/nixOS_config"><img src="https://img.shields.io/badge/Repository-1a1b27?style=flat-square&logo=github&logoColor=c0caf5" alt="Repository"/></a>
+        <a href="https://mi-portfolio-fabio.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-7aa2f7?style=flat-square&logo=vercel&logoColor=1a1b27" alt="Live Demo"/></a>
+        <a href="https://github.com/FabioRieker/mi-portfolio-fabio"><img src="https://img.shields.io/badge/Repository-1a1b27?style=flat-square&logo=github&logoColor=c0caf5" alt="Repository"/></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -88,7 +89,7 @@
 ### Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,ts,angular,react,vite,python,mysql,supabase,docker,githubactions,aws,linux,nix,nginx,git&theme=dark&perline=8" alt="Tech Stack"/>
+  <img src="https://skillicons.dev/icons?i=java,spring,ts,angular,react,vite,python,mysql,supabase,docker,githubactions,aws,linux,bash,nginx,git&theme=dark&perline=8" alt="Tech Stack"/>
 </p>
 
 <details>
@@ -98,10 +99,10 @@
 | Area | Tools &amp; Technologies |
 |---|---|
 | **Backend** | Java 17, Spring Boot, REST APIs, OAuth 2.0, JDBC, Row-Level Security |
-| **Frontend &amp; Hybrid** | TypeScript, Angular (Standalone / Signals), React, Ionic, Vite, HTML/CSS |
+| **Frontend &amp; Hybrid** | TypeScript, Angular (Standalone / Signals), React, Ionic, Tailwind CSS, Vite |
 | **Data** | SQL, MySQL, Supabase (PostgreSQL) |
 | **Testing &amp; Quality** | Vitest, Playwright (E2E), ESLint, Prettier, Husky, Commitlint |
-| **Cloud, Systems &amp; DevOps** | AWS (Cloud Foundations), Docker, Nginx, GitHub Actions, Linux, NixOS, Bash |
+| **Cloud, Systems &amp; DevOps** | AWS (Cloud Foundations), Docker, Nginx, GitHub Actions, Linux, Bash |
 
 </details>
 
