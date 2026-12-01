@@ -19,8 +19,8 @@
 </p>
 
 <p align="center">
-  <b>Backend &amp; Full-Stack Developer</b> based in Madrid with a systems administration background and <b>AWS Cloud Foundations</b>.<br/>
-  Focused on designing, testing and shipping reliable software across <b>Java / Spring Boot</b>, <b>TypeScript</b>, and <b>Linux / Cloud</b>.
+  <b>Backend &amp; Full-Stack Developer</b> based in Madrid, growing toward <b>DevSecOps</b> with a systems background and <b>AWS Cloud Foundations</b>.<br/>
+  Focused on building tested software backed by automated <b>CI/CD pipelines</b>, containerized deployments and security-first practices.
 </p>
 
 ---
@@ -98,11 +98,11 @@
 
 | Area | Tools &amp; Technologies |
 |---|---|
-| **Backend** | Java 17, Spring Boot, REST APIs, OAuth 2.0, JDBC, Row-Level Security |
+| **Backend** | Java 17, Spring Boot, REST APIs, OAuth 2.0, JDBC |
+| **CI/CD, DevSecOps &amp; Cloud** | GitHub Actions, Docker, Nginx, AWS (Cloud Foundations), Linux, Bash, Row-Level Security |
+| **Testing &amp; Quality Gates** | Vitest, Playwright (E2E), ESLint, Prettier, Husky, Commitlint |
 | **Frontend &amp; Hybrid** | TypeScript, Angular (Standalone / Signals), React, Ionic, Tailwind CSS, Vite |
 | **Data** | SQL, MySQL, Supabase (PostgreSQL) |
-| **Testing &amp; Quality** | Vitest, Playwright (E2E), ESLint, Prettier, Husky, Commitlint |
-| **Cloud, Systems &amp; DevOps** | AWS (Cloud Foundations), Docker, Nginx, GitHub Actions, Linux, Bash |
 
 </details>
 

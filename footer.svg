@@ -26,5 +26,5 @@
   </style>
   <rect x="0" y="10" width="1200" height="1.5" fill="url(#lineG)"/>
   <rect x="0" y="9.5" width="180" height="2.5" fill="url(#pulseG)" class="runner"/>
-  <text x="600" y="40" text-anchor="middle" class="mono" font-size="12" fill="#565f89">Madrid, Spain  ·  Open to Backend &amp; Full-Stack opportunities  ·  fabiorieker@gmail.com</text>
+  <text x="600" y="40" text-anchor="middle" class="mono" font-size="12" fill="#565f89">Madrid, Spain  ·  Backend · CI/CD · DevSecOps  ·  fabiorieker@gmail.com</text>
 </svg>

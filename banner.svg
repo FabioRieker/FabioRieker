@@ -113,14 +113,14 @@
     <rect x="0" y="0" width="260" height="2.5" fill="url(#beamGrad)" class="beam"/>
 
     <g transform="translate(58, 48)">
-      <rect width="386" height="32" rx="16" fill="#13141f" stroke="#292e42" stroke-width="1"/>
+      <rect width="364" height="32" rx="16" fill="#13141f" stroke="#292e42" stroke-width="1"/>
       <circle cx="18" cy="16" r="4.2" fill="#9ece6a" class="status-dot"/>
-      <text x="33" y="20" class="mono" font-size="11.5" font-weight="600" letter-spacing="0.65" fill="#a9b1d6">MADRID, ES · SOFTWARE DEVELOPER · AWS CLOUD</text>
+      <text x="33" y="20" class="mono" font-size="11.5" font-weight="600" letter-spacing="0.65" fill="#a9b1d6">MADRID, ES · BACKEND · CI/CD &amp; DEVSECOPS</text>
     </g>
 
     <text x="58" y="152" class="sans" font-size="62" font-weight="800" letter-spacing="-1.8" fill="url(#titleGrad)">Fabio Rieker</text>
     <text x="58" y="194" class="sans" font-size="21">
-      <tspan font-weight="600" fill="#7aa2f7">Backend &amp; Full-Stack Developer</tspan><tspan fill="#565f89">  ·  </tspan><tspan font-weight="400" fill="#9aa5ce">Systems, Cloud &amp; Automation</tspan>
+      <tspan font-weight="600" fill="#7aa2f7">Backend &amp; Full-Stack Developer</tspan><tspan fill="#565f89">  ·  </tspan><tspan font-weight="400" fill="#9aa5ce">CI/CD, Cloud &amp; DevSecOps</tspan>
     </text>
     <rect x="58" y="216" width="280" height="2" rx="1" fill="url(#accentRule)" opacity="0.85"/>
 
@@ -131,11 +131,11 @@
       <rect x="182" y="0" width="224" height="34" rx="8" fill="#24283b" stroke="#343b58" stroke-width="1"/>
       <text x="294" y="21.5" text-anchor="middle" class="mono" font-size="12.5" fill="#c0caf5">TypeScript · Angular · React</text>
 
-      <rect x="418" y="0" width="214" height="34" rx="8" fill="#24283b" stroke="#343b58" stroke-width="1"/>
-      <text x="525" y="21.5" text-anchor="middle" class="mono" font-size="12.5" fill="#c0caf5">Linux · Docker · CI/CD</text>
+      <rect x="418" y="0" width="224" height="34" rx="8" fill="#24283b" stroke="#343b58" stroke-width="1"/>
+      <text x="530" y="21.5" text-anchor="middle" class="mono" font-size="12.5" fill="#c0caf5">CI/CD · Docker · DevSecOps</text>
     </g>
 
-    <text x="58" y="304" class="mono" font-size="11.5" fill="#565f89">Building tested, reliable software from backend APIs to cloud delivery.</text>
+    <text x="58" y="304" class="mono" font-size="11.5" fill="#565f89">Engineering secure, automated software from backend APIs to CI/CD pipelines.</text>
 
     <g transform="translate(734, 48)">
       <g class="term-float" filter="url(#termShadow)">
@@ -162,14 +162,14 @@
         <text x="106" y="146" class="mono" font-size="12.5" fill="#a9b1d6">Angular · React · Ionic · TS</text>
 
         <text x="22" y="172" class="mono" font-size="12.5" fill="#bb9af7">devops:</text>
-        <text x="106" y="172" class="mono" font-size="12.5" fill="#a9b1d6">Linux · Docker · Actions · AWS</text>
+        <text x="106" y="172" class="mono" font-size="12.5" fill="#a9b1d6">CI/CD · Docker · Linux · AWS</text>
 
         <text x="22" y="198" class="mono" font-size="12.5" fill="#bb9af7">langs:</text>
         <text x="106" y="198" class="mono" font-size="12.5" fill="#a9b1d6">ES (native) · EN (B2) · DE</text>
 
         <text x="22" y="224" class="mono" font-size="12.5" fill="#bb9af7">status:</text>
-        <text x="106" y="224" class="mono" font-size="12.5" fill="#9ece6a">shipping real systems</text>
-        <rect x="274" y="212" width="7.5" height="15" rx="1" fill="#7aa2f7" class="cursor"/>
+        <text x="106" y="224" class="mono" font-size="12.5" fill="#9ece6a">shipping secure pipelines</text>
+        <rect x="302" y="212" width="7.5" height="15" rx="1" fill="#7aa2f7" class="cursor"/>
       </g>
     </g>
   </g>
